@@ -114,7 +114,7 @@
           {
             "name": "heat_content_anomaly",
             "type": "number",
-            "description": "Ocean heat content anomaly: heat stored in the layer compared with NCEI's long-term climatological mean, in 10^22 joules. Differences between years are what matter.",
+            "description": "Ocean heat content anomaly: heat stored in the layer compared with NCEI's long-term climatological mean, in 10²² joules. Differences between years are what matter.",
             "unit": "10^22 joules"
           },
           {
@@ -185,7 +185,7 @@
           {
             "name": "heat_content_anomaly",
             "type": "number",
-            "description": "Ocean heat content anomaly: heat stored in the layer compared with NCEI's long-term climatological mean, in 10^22 joules. Differences between years are what matter.",
+            "description": "Ocean heat content anomaly: heat stored in the layer compared with NCEI's long-term climatological mean, in 10²² joules. Differences between years are what matter.",
             "unit": "10^22 joules"
           },
           {
@@ -202,7 +202,7 @@
     {
       "name": "world-ocean-heat",
       "title": "The top 2,000 m of the ocean set a new heat record every year from 2017 to 2025",
-      "description": "World Ocean heat content compared with the long-term average, in 10^22 joules, for the top 700 m (since 1955) and the top 2,000 m (since 2005). Between 2005 and 2025 the top 2,000 m gained 22 × 10^22 joules.",
+      "description": "World Ocean heat content compared with the long-term average, in 10²² joules, for the top 700 m (since 1955) and the top 2,000 m (since 2005). Between 2005 and 2025 the top 2,000 m gained 22 × 10²² joules.",
       "resources": [
         "ocean-heat-content-annual"
       ],
