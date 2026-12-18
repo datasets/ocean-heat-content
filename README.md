@@ -1,4 +1,4 @@
-How much heat the world's oceans hold, every year since 1955, in the top 700 m and top 2,000 m. The top 2,000 m set a new record every year from 2017 to 2025, nine years running. Yearly and five-year (pentadal) figures for the World Ocean, both hemispheres and the Atlantic, Indian and Pacific, from NOAA's National Centers for Environmental Information (NCEI).
+The top 2,000 m of the world's oceans set a new heat record every year from 2017 to 2025, nine years running. How much heat the oceans hold, every year since 1955, in the top 700 m and top 2,000 m: yearly and five-year (pentadal) figures for the World Ocean, both hemispheres and the Atlantic, Indian and Pacific, from NOAA's National Centers for Environmental Information (NCEI).
 
 Updated quarterly from NCEI (see Upkeep).
 
