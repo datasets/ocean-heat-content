@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+<meta charset="UTF-8">
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<title>Global Ocean Heat and Salt Content - Seasonal, Yearly, and Pentadal Fields</title>
+<meta name="DC.title" content="Global Ocean Heat and Salt Content - Seasonal, Yearly, and Pentadal Fields">
+<meta name="author" content="Tim Boyer">
+<meta name="DC.language" content="en">
+<meta name="keywords" content="ocean warming, heat content, salinity anomaly fields, temperature anomaly fields, global change, climate and interannual variability,oceanography,ocean,data,archive,marine,coast,temperature,salinity,buoy,ocean climate,world ocean atlas,nitrate,phosphate,silicate,CTD,XBT,ADCP,SST,circulation,currents,sea level,altimetry,chlorophyll,plankton,ocean chemistry,ocean physics,ocean biology,ocean profiles,ocean time series,GTSPP,WOCE,JGOFS,World Data Center,alkalinity,pH,nitrite,dissolved oxygen,satellite,remote sensing,wave height,GODAR,NODC">
+    <meta charset="UTF-8">
+    <meta name="robots" content="index, follow">
+    <link rel="shortcut icon" href="https://www.ncei.noaa.gov/themes/custom/ncei/favicon.ico">
+    <meta name="MobileOptimized" content="width">
+    <meta name="HandheldFriendly" content="true">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style type="text/css">
+.ncei-static-fadein-js #ncei-static-body-inner { display: none; }
+    </style>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js" integrity="sha384-ZvpUoO/+PpLXR1lu4jmpXWu80pZlYUAfxl5NsBMWOEPSjUn/6Z/hRTt8+pR6L4N2" crossorigin="anonymous"></script>
+  <link rel="stylesheet" media="all" href="/data/oceans/filter/stable/css/ncei-static.css">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+  
+  
+  
+  
+
+<script type="text/javascript">
+function displayText(a){
+var e=document.getElementById(a);
+if(!e)return true;
+if(e.style.display=="none"){
+e.style.display="block"
+}
+else{
+e.style.display="none"
+}
+return true;
+}
+</script>
+
+
+        <style type="text/css">
+.container {
+  font-family: 'Source Sans Pro',sans-serif;
+}
+        </style>
+      </head>
+  
+  <body>
+<a href="#main-content" class="ncei-static-skip-link">Skip to main content</a>
+    
+    <div id="ncei-static-body" class="">
+      
+      <div id="ncei-static-body-inner">
+	<div class="ncei-static-container">
+	  <div id="ncei-static-header" class="ncei-static ncei-static-header">
+	    <header role="banner">
+	      <div class="ncei-static-logo">
+		<a href="/">
+		  <img src="https://www.ncei.noaa.gov/themes/custom/ncei/logo.svg" title="Link to NCEI's Homepage" alt="Link to NCEI's Homepage">
+		</a>
+	      </div>
+	    </header>
+	    <nav class="ncei-static-nav">
+	      <div class="ncei-static-mobile-menu">
+		<a href="#">
+		  <div> </div>
+		  <div> </div>
+		  <div> </div>
+		</a>
+	      </div>
+	      <div id="ncei-static-navigation" class="ncei-static-menu"><ul>
+		  <li><a href="/">Home</a></li>
+		  <li><a href="/products">Products</a></li>
+		  <li>
+<a href="/services">Services</a>
+		    <ul>
+		     <li><a href="/access">Access</a></li>
+		     <li><a href="/archive">Archive</a></li>
+		     <li><a href="/certification">Certification</a></li>
+		     <li><a href="/maps-and-geospatial-products">Maps</a></li>
+		     <li><a href="/monitoring">Monitoring</a></li>
+		     <li><a href="/online-store">Online Store</a></li>
+		     <li><a href="/regional">Regional</a></li>
+		     <li><a href="/services/world-data-system">World Data System</a></li>
+		    </ul>
+		  </li>
+		  <li>
+<a href="/resources">Resources</a>
+		    <ul>
+		     <li><a href="/alerts">Alerts</a></li>
+		     <li><a href="/resources/education">Education</a></li>
+		     <li><a href="/resources/metadata">Metadata</a></li>
+		     <li><a href="/resources/newis">NEWIS</a></li>
+		     <li><a href="/weather-climate-links">Quick Links</a></li>
+		     
+		    </ul>
+		  </li>
+		  <li>
+<a href="/news">News</a>
+		    <ul>
+		      <li><a href="/bams-state-of-climate">BAMS</a></li>
+		      <li><a href="https://repository.library.noaa.gov/gsearch?terms=national%20centers%20for%20environmental%20information">Publications</a></li>
+		    </ul>
+		  </li>
+		  <li>
+<a href="/about">About</a>
+		    <ul>
+		      <li><a href="/about/locations">Locations</a></li>
+		      <li><a href="/about/our-impact">Our Impact</a></li>
+		    </ul>
+		  </li>
+		  <li><a href="/contact">Contact</a></li>
+		  <li class="ncei-static-search">
+		    <form title="Search NCEI" action="https://search.usa.gov/search" accept-charset="UTF-8" method="GET">
+		      <input type="hidden" name="utf8" value="✓">
+		      <input type="hidden" name="affiliate" id="affiliate" value="nceinoaa">
+		      <input type="text" name="query" autocomplete="off" placeholder="Search NCEI" tabindex="0">
+		      <button name="commit" type="submit">
+			<img src="https://www.ncei.noaa.gov/themes/custom/ncei/images/icons/src/search.svg" alt="magnifying glass" title="magnifying glass">
+			Search
+		      </button>
+		    </form>
+		  </li>
+		</ul></div>
+	      
+	    </nav>
+	  </div>
+	</div>
+
+	
+	<a href="#content" id="main-content"></a>
+
+	
+	<div id="ncei-static-site-alert" style="display: none;" class="ncei-static-site-alert">
+	  
+	  <a class="ncei-static-alert-endpoint" href="/alerts/maryland/api"></a>
+	  
+	  <div class="ncei-static-alert-wrapper" role="alert">
+	    <div class="ncei-static-alert-body">
+	      <div class="ncei-static-alert-text"></div>
+	    </div>
+	  </div>
+	</div>
+
+	<div id="ncei-static-main-container">
+	  
+	  <div id="ncei-static-main-content" class="">
+<a href="#content" id="main-content" tabindex="-1" class="sr-only sr-only-focusable"></a><a href="#main-content" class="visually-hidden focusable" style="display:none;">Skip to main content</a>
+<div class="bg-light" style="padding-top: 8px; padding-bottom: 8px; ">
+ <div class="container">
+  <a href="https://ncei.noaa.gov/products/ocean-heat-salt-sea-level" class="text-body link-dark">
+  Global Ocean Heat and Salt Content</a>
+   <span style="padding-left: 10px; padding-right: 10px">/</span>
+   <a href="monthly_analysis.html" class="text-body link-dark">Monthly Fields</a>
+   <span style="padding-left: 10px; padding-right: 10px">/</span>
+   <span class="text-body link-dark">Seasonal, Yearly, and Pentadal Fields</span>
+ </div>
+</div>
+
+<style type="text/css">
+     a:link {
+     color: #261E9E; !important;
+      }
+
+      .card {
+          position: relative;
+          display: flex;
+          flex-direction: column;
+          min-width: 0;
+          background-color: #fff;
+          border: 1px solid rgba(0,0,0,.125);
+          border-radius: .25rem;
+       }
+      .card-header {
+          font-family: Arial;
+      }
+      .card-link {
+       color: #261E9E; !important;
+      }
+      .notes-display {
+      padding: 0.65rem 1.0rem 26.0rem 1.5rem;
+      }
+
+      .info-display {
+      border: 1px solid rgba(0,0,0,.125);
+      border-radius: .25rem;
+      }
+
+      .graphic-display {
+      padding: 0.7rem 0.5rem 2.25rem 1.0rem;
+      }
+   a:focus {
+      background-color: #E6F2FF; !important;
+      color: #261E9E;
+     }
+
+
+#features div + div { display:none;}
+
+#features, #slidingFeatures, #labelFeatures, #basicFeatures, #thumbFeatures {
+        background: #fff;
+        position: relative;
+        overflow: hidden;
+        margin:0;
+        padding:10px 0px 0px 0px;
+        width: 540px;
+        height: 374px;
+        -webkit-border-top-left-radius: 6px;
+        -webkit-border-top-right-radius: 6px;
+        -moz-border-radius-topleft: 6px;
+        -moz-border-radius-topright: 6px;
+        }
+.jshowoff {
+        width: 540px;
+        margin: 0;
+        }
+.jshowoff div {
+        width: 540px;
+        height: 374px;
+        }
+.jshowoff div, .jshowoff img, .jshowoff {
+        -webkit-border-top-left-radius: 6px;
+        -webkit-border-top-right-radius: 6px;
+        }
+#basicFeatures, .jshowoff.basicFeatures, .jshowoff.basicFeatures img, .jshowoff.basicFeatures div {
+        -webkit-border-radius: 0;
+        -moz-border-radius: 0;
+        }
+.jshowoff div p, .jshowoff div h2 {
+        _background-color: #fff;
+        }
+.jshowoff h2, .jshowoff p {
+        font-size: 18px;
+        padding: 15px 20px 0px;
+        margin: 0;
+        }
+.jshowoff p {
+        font-size: 13px;
+        line-height: 24px;
+        }
+
+.jshowoff p.jshowoff-slidelinks {
+        position: absolute;
+        bottom: 2px;
+        left: 34px;
+        margin: 0;
+        padding: 0;
+        }
+.jshowoff-slidelinks a, .jshowoff-controls a {
+        display: block;
+        background-color: #666666;
+        color: #fff;
+        padding: 2px 8px 2px 8px;
+        margin: 0px 0 0px 10px;
+        float: left;
+        text-decoration: none;
+        -moz-border-radius: 3px;
+        -webkit-border-radius: 3px;
+        outline: none;
+        font-size: 11px;
+        line-height: 10px;
+        }
+.jshowoff-slidelinks a:hover, .jshowoff-controls a:hover {
+        color: #fff;
+        }
+.jshowoff-slidelinks a.jshowoff-active, .jshowoff-slidelinks a.jshowoff-active:hover {
+        background-color: #fff;
+        color: #000;
+        }
+
+.jshowoff-slidelinks a:focus, .jshowoff-controls a:focus {
+      background-color: #EFEFEF;
+      color: #000;
+      border:1px solid #777;
+     }
+
+.jshowoff-slidelinks a.jshowoff-active, .jshowoff-slidelinks a.jshowoff-active:focus {
+      background-color: #EFEFEF;
+      color: #000;
+      border:1px solid #777;
+     }
+
+
+
+p.jshowoff-controls {
+        background: #cecece;
+        border-top:1px solid #777;
+        overflow: auto;
+        height: 100%;
+        padding: 4px 0 4px 0px;
+        margin: 0px 0px 4px 0px;
+        }
+.jshowoff-controls a {
+        margin: 5px 5px 0 0;
+        font-size: 12px;
+        line-height: 15px;
+        padding: 4px 8px 5px;
+        }
+
+.jshowoff-pausetext {
+        color: #fff;
+        }
+
+</style>
+
+<div class="container" style="padding-top:4px; padding-bottom:20px;">
+
+<h2 style="padding-top:16px">Global Ocean Heat and Salt Content: 
+Seasonal, Yearly, and Pentadal Fields</h2>
+<div class="row" style="padding-top:4px">
+<p class="text-body border-top border-bottom pt-1 pb-1" style="padding-left:20px">
+Data distribution figures for temperature and salinity observations, temperature and salinity anomaly fields for depths 0-2000m, heat content and steric sea level
+(thermosteric, halosteric, total) are updated quarterly. 
+Temperature anomalies and heat content fields are detailed in 
+<span class="font-italic">World Ocean Heat Content and Thermosteric Sea Level change (0-2000 m),
+1955-2010</span>, <a href="https://www.ncei.noaa.gov/data/oceans/woa/PUBLICATIONS/grlheat12.pdf">publication</a> (pdf, 8.1 MB).
+The same calculations have been extended to keep the fields current and include fields of salinity anomalies, and steric sea level components.
+Explanation of differences in heat content between published work and online values is outlined in the
+<a href="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/PDF/heat_content_differences.pdf">comments</a> (pdf, 4.2 MB). 
+Information regarding erroneus values is outlined in the 
+<a href="index.html#ShowNote" javascript: onclick="return displayText('ShowNote')">
+<code class="highlighter-rouge">notes</code></a>.
+</p>
+</div>
+<div class="border-bottom pb-2 mb-2" id="ShowNote" style="display:none">
+<p class="text-danger font-italic">
+Note: Between 0600 GMT and 1800 GMT Feb 14 2019,
+data and figures for all ocean heat, salt, and steric sea level variables had
+erroneous values for year 2018, all four quarters of 2018, and pentad
+2014-2018.
+This was due to a test run of the system without Argo
+floats - the results of which were meant to be internal only.
+</p>
+
+<p class="pb-0 mb-0 text-danger font-italic">
+Note: Between 1100 GMT May 10 2019 and 2100 GMT July 18 2019, data and figures for all salt, halosteric and total steric sea
+level variables had extreme anomalous values for the first quarter (Jan - Mar) of 2019. The extreme anomalous values were a result
+of an area of deep (50m-2000m) and extreme freshening (&lt; -3 salinity anomaly) in the Arctic Ocean and were a product of limited in situ 
+drifting buoy float data in the area.  After careful consideration, we determined to flag these data.
+Due to the scarcity of data in the area, the objective analysis of the limited drifting buoy float observations create
+a very large and fresh area in the Arctic Ocean, which is not representative of actual conditions.
+<button type="button" class="close btn btn-light pt-0 pb-0 pl-1 pr-1 btn-sm float-right" aria-label="Close" onclick="return displayText('ShowNote')">
+  <span aria-hidden="true">×</span>
+</button>
+<span class="float-right text-secondary pr-2">close</span>
+</p>
+</div>
+
+<div class="row" style="padding-top:0px">
+<div class="col-sm-6 col-md-6 col-lg-6">
+
+<div class="row no-gutters pb-0" style="padding-top:0.0rem">
+
+<div class="card pb-0" style="width: 28.5rem;">
+  <div class="card-header pb-1 pt-1 pl-2">
+  Temperature
+  </div>
+  <div class="card-body pb-0 mb-0 pt-2 text-nowrap">
+  <ul class="mb-0 pb-2 pl-2" style="list-style-type:circle;">
+  <li>
+<a href="bin/ddfigt.pl?action=start" class="text-dark link-dark" title="Temperature: Data distribution figures (0-2000 m)">Data distribution figures</a> (0-2000 m)</li>
+  <li><a href="bin/anomfigt.pl?action=start" class="text-dark link-dark" title="Temperature: Anomaly figures">Anomaly figures</a></li>
+  <li>
+<a href="climatology.html" class="text-dark link-dark" title="Temperature: Climatological fields ASCII data files">Climatological fields</a> ASCII files</li>
+  <li>
+<a href="anomaly_data_t.html" class="text-dark link-dark" title="Temperature: Anomaly fields ASCII and netCDF files">Anomaly fields</a> ASCII and netCDF files</li>
+  </ul>
+  </div>
+</div>
+</div>
+
+<div class="row no-gutters pb-0" style="padding-top:1.0rem;">
+<div class="card pb-0" style="width: 28.5rem;">
+  <div class="card-header text-nowrap pb-1 pt-1 pl-2">
+  Vertically Averaged Temperature Anomaly
+  </div>
+  <div class="card-body pb-0 mb-0 pt-2 text-nowrap">
+  <ul class="mb-0 pb-2 pl-2" style="list-style-type:circle">
+  <li>Figures <a href="bin/avtfig1.pl?action=start" class="text-dark link-dark" title="Vertically Averaged Temperature Anomaly Figures: (0-100 m)">(0-100 meters)</a>
+</li>
+  <li>Figures <a href="bin/avtfig2.pl?action=start" class="text-dark link-dark" title="Vertically Averaged Temperature Anomaly: Figures (0-700 m)">(0-700 meters)</a>
+</li>
+  <li>Figures <a href="bin/avtfig3.pl?action=start" class="text-dark link-dark" title="Vertically Averaged Temperature Anomaly Figures: (0-2000 m)">(0-2000 meters)</a>
+</li>
+  <li>
+<a href="avt_global.html" class="text-dark link-dark" title="Vertically Averaged Temperature Anomaly: ASCII and netCDF files">Global analyzed fields</a> ASCII and netCDF files</li>
+  <li>
+<a href="basin_avt_data.html" class="text-dark link-dark" title="Vertically Averaged Temperature Anomaly Basin time series fields: ASCII files">Basin time series fields</a> ASCII files</li>
+  </ul>
+ </div>
+</div>
+</div>
+
+<div class="row no-gutters pb-0" style="padding-top:1.0rem;">
+<div class="card pb-0" style="width: 28.5rem;">
+  <div class="card-header text-nowrap pb-1 pt-1 pl-2">
+  Heat Content
+  </div>
+<div class="card-body pb-0 mb-0 pt-2 text-nowrap">
+ <ul class="mb-0 pb-2 pl-2" style="list-style-type:circle">
+ <li>Figures <a href="bin/heatfig1.pl?action=start" class="text-dark link-dark" title="Heat Content Figures: (0-700 meters)">(0-700 meters)</a>
+</li>
+ <li>Figures <a href="bin/heatfig2.pl?action=start" class="text-dark link-dark" title="Heat Content Figures: (0-2000 meters)">(0-2000 meters)</a>
+</li>
+ <li>
+<a href="heat_global.html" class="text-dark link-dark" title="Heat Content Global analyzed fields: ASCII and netCDF files">Global analyzed fields</a> ASCII and netCDF files</li>
+ <li>
+<a href="basin_heat_data.html" class="text-dark link-dark" title="Heat Content Basin time series fields: ASCII files">Basin time series fields</a> ASCII files</li>
+ </ul>
+ </div>
+</div>
+</div>
+
+<div class="row no-gutters pb-0" style="padding-top:1.0rem;">
+<div class="card pb-0" style="width: 28.5rem;">
+  <div class="card-header text-nowrap pb-1 pt-1 pl-2">
+  Thermosteric Sea Level
+  </div>
+  <div class="card-body pb-0 mb-0 pt-2 text-nowrap">
+  <ul class="mb-0 pb-2 pl-2" style="list-style-type:circle">
+  <li>Figures <a href="bin/tslfig1.pl?action=start" class="text-dark link-dark" title="Thermosteric Sea Level Figures: 0-700 meters">(0-700 meters)</a>
+</li> 
+  <li>Figures <a href="bin/tslfig2.pl?action=start" class="text-dark link-dark" title="Thermosteric Sea Level Figures: 0-2000 meters">(0-2000 meters)</a>
+</li>
+  <li>
+<a href="tsl_global.html" class="text-dark link-dark" title="Thermosteric Sea Level Global analyzed fields: ASCII and netCDF files">Global analyzed fields</a> ASCII and netCDF files</li>
+  <li>
+<a href="basin_tsl_data.html" class="text-dark link-dark" title="Thermosteric Sea Level Basin time series fields: ASCII files">Basin time series fields</a> ASCII files</li>
+  </ul>
+  </div>
+</div>
+</div>
+
+<div class="row no-gutters pb-0" style="padding-top:1.0rem;">
+<div class="card pb-0" style="width: 28.5rem;">
+  <div class="card-header text-nowrap pb-1 pt-1 pl-2">
+  Salinity
+  </div>
+  <div class="card-body pb-0 mb-0 pt-2 text-nowrap">
+  <ul class="mb-0 pb-2 pl-2" style="list-style-type:circle">
+  <li>
+<a href="bin/ddfigs.pl?action=start" class="text-dark link-dark" title="Salinity Data Distribution Figures: 0-2000 meters">Data distribution figures</a> (0-2000 m)</li>
+  <li>
+<a href="bin/anomfigs.pl?action=start" class="text-dark link-dark" title="Salinity Anomaly Figures: 0-2000 meters">Anomaly figures</a> (0-2000 m)</li>
+  <li>
+<a href="anomaly_data_s.html" class="text-dark link-dark" title="Salinity Anomaly Fields: ASCII and netCDF files">Anomaly fields</a> ASCII and netCDF files</li>
+
+
+  </ul>
+  </div>
+</div>
+</div>
+
+<div class="row no-gutters pb-0" style="padding-top:1.0rem;">
+<div class="card pb-0" style="width: 28.5rem;">
+  <div class="card-header text-nowrap pb-1 pt-1 pl-2">
+  Vertically Averaged Salinity Anomaly
+  </div>
+  <div class="card-body pb-0 mb-0 pt-2 text-nowrap">
+  <ul class="mb-0 pb-2 pl-2" style="list-style-type:circle">
+  <li>Figures <a href="bin/avsfig1.pl?action=start" class="text-dark link-dark" title="Vertically Averaged Salinity Anomaly Figures: 0-100 meters">(0-100 meters)</a>
+</li>
+  <li>Figures <a href="bin/avsfig2.pl?action=start" class="text-dark link-dark" title="Vertically Averaged Salinity Anomaly Figures: 0-700 meters">(0-700 meters)</a>
+</li>
+  <li>Figures <a href="bin/avsfig3.pl?action=start" class="text-dark link-dark" title="Vertically Averaged Salinity Anomaly Figures: 0-2000 meters">(0-2000 meters)</a>
+</li>
+  <li>
+<a href="avs_global.html" class="text-dark link-dark" title="Vertically Averaged Salinity Anomaly Global analyzed fields: ASCII  and netCDF files">Global analyzed fields</a> ASCII  and netCDF files</li>
+  <li>
+<a href="basin_avs_data.html" class="text-dark link-dark" title="Vertically Averaged Salinity Anomaly Basin time series fields: ASCII files">Basin time series fields</a> ASCII files</li>
+  </ul>
+  </div>
+</div>
+</div>
+
+<div class="row no-gutters pb-0" style="padding-top:1.0rem;">
+<div class="card pb-0" style="width: 28.5rem;">
+  <div class="card-header text-nowrap pb-1 pt-1 pl-2">
+  Halosteric Sea Level
+  </div>
+  <div class="card-body pb-0 mb-0 pt-2 text-nowrap">
+  <ul class="mb-0 pb-2 pl-2" style="list-style-type:circle">
+  <li>Figures <a href="bin/hslfig1.pl?action=start" class="text-dark link-dark" title="Halosteric Sea Level Figures: 0-700 meters">(0-700 meters)</a>
+</li>
+  <li>Figures <a href="bin/hslfig2.pl?action=start" class="text-dark link-dark" title="Halosteric Sea Level Figures: 0-2000 meters">(0-2000 meters)</a>
+</li>
+  <li>
+<a href="hsl_global.html" class="text-dark link-dark" title="Halosteric Sea Level Global analyzed fields: ASCII and netCDF files">Global analyzed fields</a> ASCII and netCDF files</li>
+  <li>
+<a href="basin_hsl_data.html" class="text-dark link-dark" title="Halosteric Sea Level Basin time series: ASCII files">Basin time series</a> ASCII files</li>
+  </ul>
+  </div>
+</div>
+</div>
+
+<div class="row no-gutters pb-0" style="padding-top:1.0rem;">
+<div class="card pb-0" style="width: 28.5rem;">
+  <div class="card-header text-nowrap pb-1 pt-1 pl-2">
+  Total Steric Sea Level
+  </div>
+  <div class="card-body pb-0 mb-0 pt-2 text-nowrap">
+  <ul class="mb-0 pb-2 pl-2" style="list-style-type:circle">
+  <li>Figures <a href="bin/fslfig1.pl?action=start" class="text-dark link-dark" title="Total Steric Sea Level Figures: 0-700 meters">(0-700 meters)</a>
+</li>
+  <li>Figures<a href="bin/fslfig2.pl?action=start" class="text-dark link-dark" title="Total Steric Sea Level Figures: 0-2000 meters">(0-2000 meters)</a>
+</li>
+  <li>
+<a href="fsl_global.html" class="text-dark link-dark" title="Total Steric Sea Level Global analyzed fields: ASCII and netCDF files">Global analyzed fields</a> ASCII and netCDF files</li>
+  <li>
+<a href="basin_fsl_data.html" class="text-dark link-dark" title="Total Steric Sea Level Basin time series: ASCII files">Basin time series</a> ASCII files</li>
+  </ul>
+  </div>
+</div>
+</div>
+
+</div>
+<div class="col-sm-6 col-md-6 col-lg-6">
+
+<div class="info-display" style="width:570px;">
+<div class="graphic-display">
+
+<div id="features">
+<div>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/heat_content55-07.png" title="Global Ocean Heat Content 1955-present 0-700 m" alt="Global Ocean Heat Content 1955-present 0-700 m" width="524" height="340">
+</div>
+<div>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/heat_content2000m.png" title="Global Ocean Heat Content 1955-present 0-2000 m" alt="Global Ocean Heat Content 1955-present 0-2000 m" width="524" height="340">
+</div>
+<div>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/heat_content700m2000myr.png" title="Comparison 0-700 m and 0-2000 m Global Ocean Heat Content 1955-present" alt="Comparison 0-700 m and 0-2000 m Global Ocean Heat Content 1955-present" width="524" height="340">
+</div> 
+<div>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/sl_therm_55-07.png" title="Thermosteric sea level 0-700 m" alt="Thermosteric sea level 0-700 m" width="524" height="340">
+</div>
+<div>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/sl_therm_2000m.png" title="Thermosteric sea level 0-2000 m" alt="Thermosteric sea level 0-2000 m" width="524" height="340">
+</div>
+<div>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/sl_therm_700_2000m.png" title="Comparison 0-700 m and 0-2000 m Thermosteric sea level" alt="Comparison 0-700 m and 0-2000 m Thermosteric sea level" width="524" height="340">
+</div>
+<div>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/halosteric_700m.png" title="Halosteric sea level 0-700 m" alt="Halosteric sea level 0-700 m" width="524" height="340">
+</div>
+<div>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/halosteric_2000m.png" title="Halosteric sea level 0-2000 m" alt="Halosteric sea level 0-2000 m" width="524" height="340">
+</div>
+<div>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/halo_700_2000m.png" title="Comparison 0-700 m and 0-2000 m Halosteric sea level" alt="Comparison 0-700 m and 0-2000 m Halosteric sea level" width="524" height="340">
+</div>
+<div>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/totalsteric_700m.png" title="Total steric sea level 0-700 m" alt="Total steric sea level 0-700 m" width="524" height="340">
+</div>
+<div>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/totalsteric_2000m.png" title="Total steric sea level 0-2000 m" alt="Total steric sea level 0-2000 m" width="524" height="340">
+</div>
+<div>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/totalster_700_2000m.png" title="Comparison 0-700 m and 0-2000 m total steric sea level" alt="Comparison 0-700 m and 0-2000 m total steric sea level" width="524" height="340">
+</div>
+<div>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/stericcomp_700m.png" title="Comparison of thermosteric and halosteric sea level anomaly 0-700 m" alt="Comparison of thermosteric and halosteric sea level anomaly 0-700 m" width="524" height="340">
+</div>
+<div>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/stericcomp_2000m.png" title="Comparison of thermosteric and halosteric sea level anomaly 0-2000 m" alt="Comparison of thermosteric and halosteric sea level anomaly 0-2000 m " width="524" height="340">
+</div>
+</div> 
+
+</div> 
+
+
+<div class="nojs">
+Your computer is JavaScript disabled.
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/heat_content55-07.png" alt="Global Ocean Heat Content 1955-present 0-700 m" width="524" height="340"><br>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/heat_content2000m.png" alt="Global Ocean Heat Content 1955-present 0-2000 m" width="524" height="340"><br>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/heat_content700m2000myr.png" alt="Comparison 0-700 m and 0-2000 m Global Ocean Heat Content 1955-present" width="524" height="340"><br>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/sl_therm_55-07.png" alt="Thermosteric sea level 0-700 m" width="524" height="340"><br>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/sl_therm_2000m.png" alt="Thermosteric sea level 0-2000 m" width="524" height="340"><br>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/sl_therm_700_2000m.png" alt="Comparison 0-700 m and 0-2000 m Thermosteric sea level 0-700 m" width="524" height="340"><br>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/halosteric_700m.png" alt="Halosteric sea level 0-700 m" width="524" height="340"><br>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/halosteric_2000m.png" alt="Halosteric sea level 0-2000 m" width="524" height="340"><br>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/halo_700_2000m.png" alt="Comparison 0-700 m and 0-2000 m Halosteric sea level" width="524" height="340"><br>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/totalsteric_700m.png" alt="Total steric sea level 0-700 m" width="524" height="340"><br>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/totalsteric_2000m.png" alt="Total steric sea level 0-2000 m" width="524" height="340"><br>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/totalster_700_2000m.png" alt="Comparison 0-700 m and 0-2000 m total steric sea level" width="524" height="340"><br>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/stericcomp_700m.png" alt="Comparison of thermosteric and halosteric sea level anomaly 0-700 m" width="524" height="340"><br>
+<img src="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/stericcomp_2000m.png" alt="Comparison of thermosteric and halosteric sea level anomaly 0-2000 m " width="524" height="340">
+</div> 
+
+<script type="text/javascript" src="./js/jquery.jshowoff.js"></script>
+
+<script type="text/javascript">
+        $(document).ready(function(){
+                $('#features').jshowoff({ autoPlay: true, changeSpeed:1000, controls:true, effect:'fade', hoverPause:false, links:true, speed:12000});
+                $('.nojs').hide();
+                $('.jshowoff-1-play').hide();
+                $('.jshowoff-1-prev').hide();
+                $('.jshowoff-1-next').hide();
+                $('.jshowoff-1-controls').css("height","18px");
+
+        });
+</script>
+
+<div class="notes-display bg-light mt-0">
+<p class="text-nowrap" style="margin-bottom:0.75rem;">
+<span class="font-weight-bold pl-0"><sup>*</sup>Notes: Switch to</span>
+<a href="index3.html" class="text-dark link-dark pl-2" title="Notes: Switch to view mean anomaly figures">mean anomaly figures</a> /
+<a href="index1.html" class="text-dark link-dark" title="Notes: Switch to view figures with error bars">figures with error bars</a>
+</p>
+<ol class="pl-1">
+<li>
+<a href="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/heat_content55-07.png" class="text-dark link-dark">Global Heat Content (0-700 meters) layer</a>
+</li>
+<li>
+<a href="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/heat_content2000m.png" class="text-dark link-dark">
+Global Heat Content (0-2000 meters) layer</a>
+</li>
+<li>
+<a href="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/heat_content700m2000myr.png" class="text-dark link-dark">
+Comparison of Global Heat Content 0-700 meters layer <i>vs.</i> 0-2000 meters layer</a>
+</li>
+<li>
+<a href="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/sl_therm_55-07.png" class="text-dark link-dark">
+Thermosteric Sea Level Anomaly (0-700 meters) layer</a>
+</li>
+<li>
+<a href="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/sl_therm_2000m.png" class="text-dark link-dark">
+Thermosteric Sea Level Anomaly (0-2000 meters) layer</a>
+</li>
+<li>
+<a href="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/sl_therm_700_2000m.png" class="text-dark link-dark">
+Comparison of Thermosteric Sea Level Anomaly 0-700 meters layer <i>vs.</i> 0-2000 meters layer</a>
+</li>
+<li>
+<a href="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/halosteric_700m.png" class="text-dark link-dark">
+Halosteric Sea Level Anomaly (0-700 meters) layer</a>
+</li>
+<li>
+<a href="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/halosteric_2000m.png" class="text-dark link-dark">
+Halosteric Sea Level Anomaly (0-2000 meters) layer</a>
+</li>
+<li>
+<a href="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/halo_700_2000m.png" class="text-dark link-dark">
+Comparison of Halosteric Sea Level Anomaly 0-700 meters layer <i>vs.</i> 0-2000 meters layer</a>
+</li>
+<li>
+<a href="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/totalsteric_700m.png" class="text-dark link-dark">
+Total Steric Sea Level Anomaly (0-700 meters) layer</a>
+</li>
+<li>
+<a href="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/totalsteric_2000m.png" class="text-dark link-dark">
+Total Steric Sea Level Anomaly (0-2000 meters) layer</a>
+</li>
+<li>
+<a href="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/totalster_700_2000m.png" class="text-dark link-dark">
+Comparison of Total Steric Sea Level Anomaly 0-700 meters layer <i>vs.</i> 0-2000 meters layer</a>
+</li>
+<li>
+<a href="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/stericcomp_700m.png" class="text-dark link-dark">
+Comparison of Thermosteric and Halosteric Sea Level Anomaly 0-700 meters</a>
+</li>
+<li>
+<a href="https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/GRAPHS/stericcomp_2000m.png" class="text-dark link-dark">
+Comparison of Thermosteric and Halosteric Sea Level Anomaly 0-2000 meters</a>
+</li>
+</ol>
+</div>
+</div> 
+
+</div> 
+
+</div> 
+
+</div> 
+
+<script type="text/javascript" src="./js/slider_hints.js"></script>
+
+
+</div>
+	</div>
+
+	<div class="ncei-static-stretch"></div>
+
+	<div class="ncei-static-container">
+	  <div class="ncei-static ncei-static-footer">
+	    <div class="ncei-static-logo">
+	      <a href="/">
+		<img src="https://www.ncei.noaa.gov/themes/custom/ncei/components/images/logo/logo.svg" title="Link to NCEI's Homepage" alt="Link to NCEI's Homepage">
+	      </a>
+	    </div>
+	    <div class="ncei-static-reference">
+	      <div>
+		<h2 class="ncei-static-title">Follow us</h2>
+		<ul>
+		  <li>
+		    <a href="https://www.facebook.com/NOAANCEI/" title="Link to @NOAANCEI Facebook" target="_blank" rel="noopener noreferrer">
+		      @NOAANCEI
+		      <img src="https://www.ncei.noaa.gov/themes/custom/ncei/images/social-icons/svg/light/facebook25.svg" title="NCEI Facebook" alt="NCEI Facebook">
+		    </a>
+		  </li>
+		  <li>
+		    <a href="https://www.instagram.com/noaadata/" title="Link to @NOAAData Instagram" target="_blank" rel="noopener noreferrer">
+		      @NOAAData
+		      <img src="https://www.ncei.noaa.gov/themes/custom/ncei/images/social-icons/svg/light/instagram.svg" title="NOAA Data Instagram" alt="NOAA Data Instagram">
+		    </a>
+		  </li>
+		  <li>
+		    <a href="https://twitter.com/NOAANCEI" title="Link to @NOAANCEI Twitter" target="_blank" rel="noopener noreferrer">
+		      @NOAANCEI
+		      <img src="https://www.ncei.noaa.gov/themes/custom/ncei/images/social-icons/svg/light/twitter16.svg" title="NCEI Twitter" alt="NCEI Twitter">
+		    </a>
+		  </li>
+		  <li>
+		    <a href="/news.xml" title="Link to subscribe to NCEI News Feed">
+		      News Feed
+		      <img src="https://www.ncei.noaa.gov/themes/custom/ncei/images/social-icons/svg/light/rss25.svg" title="NCEI RSS Feed" alt="NCEI RSS Feed">
+		    </a>
+		  </li>
+		</ul>
+	      </div>
+	    </div>
+	    <div class="ncei-static-reference">
+	      <div>
+	      <h2 class="ncei-static-title">Contact us</h2>
+	      <ul>
+		<li>
+		  <a class="ncei-static-contact ncei-static-mailto" href="mailto:ncei.info@noaa.gov" title="Contact NCEI NOAA via email">
+		    Email: ncei.info@noaa.gov
+		  </a>
+		</li>
+		<li>
+		  <a class="ncei-static-contact ncei-static-telephone" href="tel:8282714800" title="Call NCEI NOAA 828-271-4800">
+		    Phone: (828) 271-4800
+		  </a>
+		</li>
+	      </ul>
+	      </div>
+	    </div>
+	  </div>
+	</div>
+	<div class="ncei-static-container ncei-static-grey-background">
+	  <div class="ncei-static ncei-static-footer-links">
+	    <nav>
+	      <ul>
+		<li>
+		  <a href="/sitemap">Sitemap</a>
+		</li>
+		<li>
+		  <a href="/privacy">Privacy Policy</a>
+		</li>
+		<li>
+		  <a href="https://www.noaa.gov/foia-freedom-of-information-act">Freedom of Information Act</a>
+		</li>
+		<li>
+		  <a href="https://www.noaa.gov/organization/information-technology/policy-oversight/information-quality">Information Quality</a>
+		</li>
+		<li>
+		  <a href="https://www.noaa.gov/disclaimer.html">Disclaimer</a>
+		</li>
+		<li>
+		  <a href="https://docs.google.com/forms/d/e/1FAIpQLSeYcbKOaK50do35QbgTprXAVSnBDC00eY22HPPA2aRdkbhujg/viewform">Take Our Survey</a>
+		</li>
+		<li>
+		  <a href="https://www.commerce.gov/">Department of Commerce</a>
+		</li>
+		<li>
+		  <a href="https://www.noaa.gov/">NOAA</a>
+		</li>
+		<li>
+		  <a href="https://www.nesdis.noaa.gov/">NESDIS</a>
+		</li>
+	      </ul>
+	    </nav>
+	  </div>
+	</div>
+      </div>
+    </div>
+    <script language="Javascript">
+if ($('#ncei-static-body').hasClass('ncei-static-fadein')) {
+  $('#ncei-static-body').addClass('ncei-static-fadein-js');
+  $(window).on('load', function() {$('#ncei-static-body-inner').fadeIn(400); });
+}
+var nceiStaticAlertEndpoints = $('.ncei-static-alert-endpoint').detach();
+var nceiStaticAlertTemplate = $('.ncei-static-alert-wrapper').detach();
+function nceiStaticAlertAdd(alerts) {
+  alerts.forEach(function(a) {
+    y = nceiStaticAlertTemplate.clone();
+    t = y.find('.ncei-static-alert-text');
+    a.body.forEach(function(b) {
+      t.append(b.value);
+    });
+    a.field_alert_type.forEach(function(at) {
+      y.addClass(at.value);
+    });
+    $('#ncei-static-site-alert').append(y);
+    $('#ncei-static-site-alert').show();
+  });
+};
+nceiStaticAlertEndpoints.each(function(k, api) {
+  $.getJSON(api.href, nceiStaticAlertAdd);
+});
+    </script>
+  <script id="_fed_an_ua_tag" type="text/javascript" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=DOC&subagency=NOAA"></script></body>
+</html>

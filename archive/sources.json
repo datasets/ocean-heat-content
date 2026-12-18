@@ -1,0 +1,108 @@
+{
+  "retrieved": "2026-12-18",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "name": "h22-w0-700m.dat",
+      "url": "https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/DATA/basin/yearly/h22-w0-700m.dat",
+      "bytes": 4104,
+      "sha256": "29114e2df7b856f88876f97ca4f073b5a04786ca86c0d643565a9f035046489b"
+    },
+    {
+      "name": "h22-w0-2000m.dat",
+      "url": "https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/DATA/basin/yearly/h22-w0-2000m.dat",
+      "bytes": 1254,
+      "sha256": "5b0fabf106dc1473f0a658baaced5245bc19e33a39c6d86294a3cf074ac0f5b4"
+    },
+    {
+      "name": "h22-a0-700m.dat",
+      "url": "https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/DATA/basin/yearly/h22-a0-700m.dat",
+      "bytes": 4104,
+      "sha256": "3bec2f5a225a1cd2fd4c8d517c9b1db0919f8c36d7c749e03d1d7df39dc2bd2d"
+    },
+    {
+      "name": "h22-a0-2000m.dat",
+      "url": "https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/DATA/basin/yearly/h22-a0-2000m.dat",
+      "bytes": 1254,
+      "sha256": "a873e03eb9783a358c79e2339652b1a13197d9f9296986e00c09ee6925bb1c50"
+    },
+    {
+      "name": "h22-i0-700m.dat",
+      "url": "https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/DATA/basin/yearly/h22-i0-700m.dat",
+      "bytes": 4104,
+      "sha256": "7a80952bd82d1077da21f55c525efca6b59414a0f948adae7f7f529d7d5ac04c"
+    },
+    {
+      "name": "h22-i0-2000m.dat",
+      "url": "https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/DATA/basin/yearly/h22-i0-2000m.dat",
+      "bytes": 1254,
+      "sha256": "9d5089598c8da7614cbb1e30652ec79134f46577a6977996183f2730a8ecf233"
+    },
+    {
+      "name": "h22-p0-700m.dat",
+      "url": "https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/DATA/basin/yearly/h22-p0-700m.dat",
+      "bytes": 4104,
+      "sha256": "b237b59ae7681fed8e2eb067b0584874d7294a0585cfb75b3aa3625d5c9c5424"
+    },
+    {
+      "name": "h22-p0-2000m.dat",
+      "url": "https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/DATA/basin/yearly/h22-p0-2000m.dat",
+      "bytes": 1254,
+      "sha256": "f8901c3255680ad6347a14af8a4dddb77ce88424763e3c108c0752f6266d8138"
+    },
+    {
+      "name": "pent_h22-w0-700m.dat",
+      "url": "https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/DATA/basin/pentad/pent_h22-w0-700m.dat",
+      "bytes": 3876,
+      "sha256": "3991a1e82d53c8dff38b27cd3ad0d89d7caa6525bf6caa98aeb565e92c45bdcc"
+    },
+    {
+      "name": "pent_h22-w0-2000m.dat",
+      "url": "https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/DATA/basin/pentad/pent_h22-w0-2000m.dat",
+      "bytes": 3876,
+      "sha256": "2160656a7afed5d87e95b079374efb83e3ade2f9d1a58e0649290ce0eddf73b4"
+    },
+    {
+      "name": "pent_h22-a0-700m.dat",
+      "url": "https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/DATA/basin/pentad/pent_h22-a0-700m.dat",
+      "bytes": 3876,
+      "sha256": "192afc7147bdf528ac95d7e604eec0775e0641464591f1514be354f7cab94790"
+    },
+    {
+      "name": "pent_h22-a0-2000m.dat",
+      "url": "https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/DATA/basin/pentad/pent_h22-a0-2000m.dat",
+      "bytes": 3876,
+      "sha256": "2984cb8b8f4f6e567091e447ccda65f79f98e689a34037e8bfaf539ac3e54b15"
+    },
+    {
+      "name": "pent_h22-i0-700m.dat",
+      "url": "https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/DATA/basin/pentad/pent_h22-i0-700m.dat",
+      "bytes": 3876,
+      "sha256": "a266ec1c16ba6a02ce942ecd0e51e4d3c48eef0a8cc5ee49ff9e1be7adf1066b"
+    },
+    {
+      "name": "pent_h22-i0-2000m.dat",
+      "url": "https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/DATA/basin/pentad/pent_h22-i0-2000m.dat",
+      "bytes": 3876,
+      "sha256": "8e784b57ded30155366e546e9e1863c85015ec2a2b08c6ad460836a6996440bd"
+    },
+    {
+      "name": "pent_h22-p0-700m.dat",
+      "url": "https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/DATA/basin/pentad/pent_h22-p0-700m.dat",
+      "bytes": 3876,
+      "sha256": "2a6e3837ffacc3d6db9a9f63c16d803816a624a9ac0eda5f2b4230826b451fc6"
+    },
+    {
+      "name": "pent_h22-p0-2000m.dat",
+      "url": "https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/DATA/basin/pentad/pent_h22-p0-2000m.dat",
+      "bytes": 3876,
+      "sha256": "414073a3c148325d7a6116a442e5bb89c2c010ee5d9faa36087c6a5ee867c834"
+    },
+    {
+      "name": "product-page.html",
+      "url": "https://www.ncei.noaa.gov/access/global-ocean-heat-content/",
+      "bytes": 37196,
+      "sha256": "a72b5b3d69d23d2dabcdcc107a427aed156b1679c6e9eabc3efe5a21ce943d85"
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "name": "ocean-heat-content",
+  "title": "Ocean heat content",
+  "description": "How much heat the world's oceans hold, every year since 1955, in the top 700 m and top 2,000 m. The top 2,000 m set a new record every year from 2017 to 2025, nine years running.",
+  "keywords": [
+    "ocean heat content",
+    "ocean warming",
+    "global warming ocean heat",
+    "noaa ocean heat content",
+    "ocean heat record",
+    "climate change oceans"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "Public domain: a work of the US federal government (NOAA National Centers for Environmental Information).",
+      "path": "https://www.usa.gov/government-copyright"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NOAA NCEI, Global Ocean Heat and Salt Content: basin time series of heat content (yearly and pentadal, 0-700 m and 0-2000 m)",
+      "path": "https://www.ncei.noaa.gov/data/oceans/woa/DATA_ANALYSIS/3M_HEAT_CONTENT/DATA/basin/"
+    },
+    {
+      "title": "NOAA NCEI, Global Ocean Heat and Salt Content (product page)",
+      "path": "https://www.ncei.noaa.gov/access/global-ocean-heat-content/"
+    },
+    {
+      "title": "Levitus et al. (2012), World ocean heat content and thermosteric sea level change (0-2000 m), 1955-2010, Geophysical Research Letters 39, L10603 (method)",
+      "path": "https://www.ncei.noaa.gov/data/oceans/woa/PUBLICATIONS/grlheat12.pdf"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "quarterly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 400,
+    "gate": {
+      "resources": {
+        "ocean-heat-content-annual": {
+          "minRows": 1100,
+          "key": [
+            "year",
+            "depth",
+            "region"
+          ],
+          "dateField": "year"
+        },
+        "ocean-heat-content-pentadal": {
+          "minRows": 1600,
+          "key": [
+            "period_start",
+            "depth",
+            "region"
+          ]
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/ocean-heat-content-annual.csv",
+      "name": "ocean-heat-content-annual",
+      "title": "Ocean heat content anomaly by year, depth layer and region",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "depth",
+          "region"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year."
+          },
+          {
+            "name": "depth",
+            "type": "string",
+            "description": "Ocean layer: '0-700 m' (yearly from 1955) or '0-2000 m' (yearly from 2005; pentadal from 1955-1959).",
+            "constraints": {
+              "enum": [
+                "0-700 m",
+                "0-2000 m"
+              ]
+            }
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "World Ocean, a hemisphere, an ocean basin (Atlantic, Indian, Pacific) or its northern or southern half.",
+            "constraints": {
+              "enum": [
+                "World Ocean",
+                "Northern Hemisphere",
+                "Southern Hemisphere",
+                "Atlantic Ocean",
+                "North Atlantic",
+                "South Atlantic",
+                "Indian Ocean",
+                "North Indian",
+                "South Indian",
+                "Pacific Ocean",
+                "North Pacific",
+                "South Pacific"
+              ]
+            }
+          },
+          {
+            "name": "heat_content_anomaly",
+            "type": "number",
+            "description": "Ocean heat content anomaly: heat stored in the layer compared with NCEI's long-term climatological mean, in 10^22 joules. Differences between years are what matter.",
+            "unit": "10^22 joules"
+          },
+          {
+            "name": "standard_error",
+            "type": "number",
+            "description": "Standard error of the anomaly, as given by NCEI.",
+            "unit": "10^22 joules"
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/ocean-heat-content-pentadal.csv",
+      "name": "ocean-heat-content-pentadal",
+      "title": "Ocean heat content anomaly, overlapping five-year (pentadal) estimates, by depth layer and region",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "period_start",
+          "depth",
+          "region"
+        ],
+        "fields": [
+          {
+            "name": "period_start",
+            "type": "year",
+            "description": "First year of the five-year period."
+          },
+          {
+            "name": "period_end",
+            "type": "year",
+            "description": "Last year of the five-year period."
+          },
+          {
+            "name": "depth",
+            "type": "string",
+            "description": "Ocean layer: '0-700 m' (yearly from 1955) or '0-2000 m' (yearly from 2005; pentadal from 1955-1959).",
+            "constraints": {
+              "enum": [
+                "0-700 m",
+                "0-2000 m"
+              ]
+            }
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "World Ocean, a hemisphere, an ocean basin (Atlantic, Indian, Pacific) or its northern or southern half.",
+            "constraints": {
+              "enum": [
+                "World Ocean",
+                "Northern Hemisphere",
+                "Southern Hemisphere",
+                "Atlantic Ocean",
+                "North Atlantic",
+                "South Atlantic",
+                "Indian Ocean",
+                "North Indian",
+                "South Indian",
+                "Pacific Ocean",
+                "North Pacific",
+                "South Pacific"
+              ]
+            }
+          },
+          {
+            "name": "heat_content_anomaly",
+            "type": "number",
+            "description": "Ocean heat content anomaly: heat stored in the layer compared with NCEI's long-term climatological mean, in 10^22 joules. Differences between years are what matter.",
+            "unit": "10^22 joules"
+          },
+          {
+            "name": "standard_error",
+            "type": "number",
+            "description": "Standard error of the anomaly, as given by NCEI.",
+            "unit": "10^22 joules"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "world-ocean-heat",
+      "title": "The top 2,000 m of the ocean set a new heat record every year from 2017 to 2025",
+      "description": "World Ocean heat content compared with the long-term average, in 10^22 joules, for the top 700 m (since 1955) and the top 2,000 m (since 2005). Between 2005 and 2025 the top 2,000 m gained 22 × 10^22 joules.",
+      "resources": [
+        "ocean-heat-content-annual"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 360,
+        "transform": [
+          {
+            "filter": "datum.region === 'World Ocean'"
+          },
+          {
+            "calculate": "toNumber(datum.heat_content_anomaly)",
+            "as": "anomaly"
+          },
+          {
+            "calculate": "datum.depth === '0-2000 m' ? 'Top 2,000 m' : 'Top 700 m'",
+            "as": "Layer"
+          },
+          {
+            "calculate": "datetime(toNumber(datum.year), 6, 1)",
+            "as": "date"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "strokeWidth": 2,
+          "point": {
+            "size": 14
+          }
+        },
+        "encoding": {
+          "x": {
+            "field": "date",
+            "type": "temporal",
+            "title": null,
+            "axis": {
+              "format": "%Y"
+            }
+          },
+          "y": {
+            "field": "anomaly",
+            "type": "quantitative",
+            "title": "Heat content vs long-term average (10²² joules)"
+          },
+          "color": {
+            "field": "Layer",
+            "type": "nominal",
+            "sort": [
+              "Top 2,000 m",
+              "Top 700 m"
+            ],
+            "scale": {
+              "range": [
+                "#111827",
+                "#8b929d"
+              ]
+            }
+          },
+          "tooltip": [
+            {
+              "field": "year",
+              "title": "Year"
+            },
+            {
+              "field": "Layer"
+            },
+            {
+              "field": "anomaly",
+              "title": "10²² joules",
+              "format": ".1f"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
